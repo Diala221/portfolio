@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(npx ng version)",
+      "Bash(ls:*)",
+      "Bash(lsof:*)",
+      "Bash(npx ng serve:*)"
+    ]
+  }
+}
